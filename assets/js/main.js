@@ -22,10 +22,10 @@
   /*Page Loader active
     ========================================================*/
 	
-		/*PRELOADER JS*/ 
+		/*PRELOADER JS
 			$('.spinner').fadeOut();
 			$('.preloader').delay(350).fadeOut('slow'); 
-		/*END PRELOADER JS*/
+		END PRELOADER JS*/
 
 		/*START MENU JS*/		
 			 if ($(window).scrollTop() > 200) {

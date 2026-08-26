@@ -587,6 +587,24 @@ a.back-to-top:hover, a.back-to-top:focus{
 	font-weight: 600;
 
 }
+.cd-headline.clip .cd-words-wrapper{
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+    vertical-align: top;
+}
+.cd-headline.clip .cd-words-wrapper b{
+    display: inline-block;
+    position: absolute;
+    left: 0;
+    top: 0;
+    white-space: nowrap;
+    opacity: 0;
+}
+.cd-headline.clip .cd-words-wrapper b.is-visible{
+    position: relative;
+    opacity: 1;
+}
 .cd-headline.clip .cd-words-wrapper::after{
     content: '';
     position: absolute;
